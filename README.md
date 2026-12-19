@@ -13,7 +13,7 @@
 | 번호 | 이름 | 주소 | 상태 | 도구 |
 |---|---|---|---|---|
 | 1 | 중개보수 묶음 | `https://holosum.kr/mcp` | 열려 있음 | 중개보수 계산기, 분양권 중개보수 계산기, 중개보수 분쟁 보고서 양식, 지분적립형 계산기, 청약 가점 계산기, 전월세 전환 상한, 차임 · 보증금 증액 상한, 상가 임대차 보호 범위, 재개발 · 재건축 입주권 판정, 홀로섬 소개 |
-| 2 | 집합건물 의결 | `https://holosum.kr/mcp/building-vote` | **곧 열림** | 안건별 정족수 표, 등기부 올리기, 안건 정족수 계산 |
+| 2 | 집합건물 의결 | `https://holosum.kr/mcp/building-vote` | 열려 있음 | 안건별 정족수 표, 등기부 올리기, 안건 정족수 계산 |
 
 도구마다 입력과 출력은 [TOOLS.md](TOOLS.md)에 있습니다.
 
@@ -28,15 +28,16 @@
 | 3 | 소규모 유지보수비 추정 | 소규모 건물의 한 해 유지보수비 범위를 추정합니다. |
 | 4 | 안양 도시개발 추정지도 | 안양의 도시개발 예상 구역을 지도로 보여 줍니다. |
 
-묶음 대신 일부 도구만 연결하고 싶으면 아래 주소를 쓸 수 있습니다.
+묶음 대신 일부 도구만 연결하고 싶으면 아래 주소나 플러그인을 쓸 수 있습니다.
 
-| 번호 | 주소 | 도구 |
-|---|---|---|
-| 1 | `https://holosum.kr/mcp/brokerage-fee` | 중개보수 계산기, 분양권 중개보수 계산기, 분쟁 보고서 양식 |
-| 2 | `https://holosum.kr/mcp/equity-share` | 지분적립형 계산기 |
-| 3 | `https://holosum.kr/mcp/subscription-score` | 청약 가점 계산기 |
-| 4 | `https://holosum.kr/mcp/rent-cap` | 전월세 전환 상한, 증액 상한 |
-| 5 | `https://holosum.kr/mcp/shop-lease-scope` | 상가 임대차 보호 범위 |
+| 번호 | 주소 | 도구 | 클로드 코드 플러그인 |
+|---|---|---|---|
+| 1 | `https://holosum.kr/mcp/brokerage-fee` | 중개보수 계산기, 분양권 중개보수 계산기, 분쟁 보고서 양식 | `holosum-brokerage-fee@holosum-mcp` |
+| 2 | `https://holosum.kr/mcp/equity-share` | 지분적립형 계산기 | `holosum-equity-share@holosum-mcp` |
+| 3 | `https://holosum.kr/mcp/subscription-score` | 청약 가점 계산기 | `holosum-subscription-score@holosum-mcp` |
+| 4 | `https://holosum.kr/mcp/rent-cap` | 전월세 전환 상한, 증액 상한 | `holosum-rent-cap@holosum-mcp` |
+| 5 | `https://holosum.kr/mcp/shop-lease-scope` | 상가 임대차 보호 범위 | `holosum-shop-lease-scope@holosum-mcp` |
+| 6 | `https://holosum.kr/mcp/building-vote` | 안건별 정족수 표, 등기부 올리기, 안건 정족수 계산 | `holosum-building-vote@holosum-mcp` |
 
 ## 연결하는 방법
 
@@ -54,7 +55,8 @@
 터미널에서는 `claude plugin marketplace add mappingwritterinkorea/isolated_planet`, `claude plugin install holosum@holosum-mcp`로도 됩니다.
 
 - 플러그인은 처음 쓸 때 이메일 인증으로 열쇠를 받습니다. 설치한 뒤 홀로섬 도구를 처음 부르면 `/mcp` 화면에서 홀로섬이 인증이 필요하다고 표시됩니다. 그 항목을 골라 나오는 동의 화면에서 이메일 인증을 마치면 열쇠가 저절로 저장되고, 이후에는 다시 묻지 않습니다.
-- 플러그인이 연결하는 서버는 `https://holosum.kr/mcp` 하나입니다. 집합건물 의결 MCP는 열리는 대로 플러그인에 더해집니다.
+- `holosum` 플러그인은 `https://holosum.kr/mcp` 묶음에 연결합니다. 서비스 하나만 쓰려면 위 표의 플러그인 이름으로 `/plugin install`을 합니다.
+- 받은 열쇠를 직접 넣으려면 환경 변수 `HOLOSUM_MCP_KEY`에 넣고 클로드 코드를 다시 엽니다. 서비스별 플러그인이 `Authorization: Bearer` 머리글로 보냅니다.
 - 열쇠를 지우고 싶으면 `/mcp`에서 홀로섬의 인증을 해제하거나 플러그인을 삭제하세요.
 
 ### 클로드(웹 · 앱)
@@ -107,12 +109,12 @@ AI가 빠진 정보를 되물으면 그대로 답해 주세요. 도구가 모자
 
 ## English
 
-**Holosum MCP server** (https://holosum.kr). Connect Claude or ChatGPT to Korean real-estate calculators: brokerage fee reference for disputes, pre-sale rights brokerage fee, equity-share housing, subscription score, rent conversion and increase caps, commercial lease coverage, and redevelopment entitlement (Seoul and Gyeonggi). A second endpoint for condominium owners' meeting quorum is coming soon.
+**Holosum MCP server** (https://holosum.kr). Connect Claude or ChatGPT to Korean real-estate calculators: brokerage fee reference for disputes, pre-sale rights brokerage fee, equity-share housing, subscription score, rent conversion and increase caps, commercial lease coverage, and redevelopment entitlement (Seoul and Gyeonggi). A second endpoint for condominium owners' meeting quorum is also open.
 
 | Endpoint | Status |
 |---|---|
 | `https://holosum.kr/mcp` (bundle) | open |
-| `https://holosum.kr/mcp/building-vote` | coming soon |
+| `https://holosum.kr/mcp/building-vote` | open |
 
 - In Claude Code, install the plugin (a key is required; you get it with email verification on first use): `/plugin marketplace add mappingwritterinkorea/isolated_planet`, then `/plugin install holosum@holosum-mcp`.
 - In other AI apps, add the URL as a custom connector. A personal key is required for every endpoint. You receive it on first connection through the consent screen with email verification (plugin, Claude and ChatGPT alike), with a default limit of 60 calls per minute and 2,000 per day per key.

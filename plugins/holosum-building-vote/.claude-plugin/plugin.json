@@ -1,0 +1,10 @@
+{
+  "name": "holosum-building-vote",
+  "version": "1.0.0",
+  "description": "홀로섬 집합건물 의결 MCP: 관리단집회 안건별 정족수 표, 등기부 올리기, 구분소유자 수와 의결권으로 가결 여부 계산(참고용). 처음 쓸 때 이메일 인증으로 열쇠를 받습니다.",
+  "author": {
+    "name": "홀로섬(holosum.kr)",
+    "url": "https://holosum.kr"
+  },
+  "homepage": "https://holosum.kr"
+}

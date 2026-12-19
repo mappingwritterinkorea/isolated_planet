@@ -1,0 +1,10 @@
+{
+  "name": "holosum-subscription-score",
+  "version": "1.0.0",
+  "description": "홀로섬 청약 가점 MCP: 청약 가점 계산기(참고용). 처음 쓸 때 이메일 인증으로 열쇠를 받습니다.",
+  "author": {
+    "name": "홀로섬(holosum.kr)",
+    "url": "https://holosum.kr"
+  },
+  "homepage": "https://holosum.kr"
+}

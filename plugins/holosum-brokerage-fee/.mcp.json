@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "holosum-brokerage-fee": {
+      "type": "http",
+      "url": "https://holosum.kr/mcp/brokerage-fee",
+      "headers": {
+        "Authorization": "Bearer ${HOLOSUM_MCP_KEY:-}"
+      }
+    }
+  }
+}

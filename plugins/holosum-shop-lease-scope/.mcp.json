@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "holosum-shop-lease-scope": {
+      "type": "http",
+      "url": "https://holosum.kr/mcp/shop-lease-scope",
+      "headers": {
+        "Authorization": "Bearer ${HOLOSUM_MCP_KEY:-}"
+      }
+    }
+  }
+}

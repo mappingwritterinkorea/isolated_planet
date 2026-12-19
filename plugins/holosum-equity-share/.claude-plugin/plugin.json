@@ -1,0 +1,10 @@
+{
+  "name": "holosum-equity-share",
+  "version": "1.0.0",
+  "description": "홀로섬 지분적립형 MCP: 지분적립형 분양의 회차별 지분과 납부액 계산기(참고용). 처음 쓸 때 이메일 인증으로 열쇠를 받습니다.",
+  "author": {
+    "name": "홀로섬(holosum.kr)",
+    "url": "https://holosum.kr"
+  },
+  "homepage": "https://holosum.kr"
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "holosum-subscription-score": {
+      "type": "http",
+      "url": "https://holosum.kr/mcp/subscription-score",
+      "headers": {
+        "Authorization": "Bearer ${HOLOSUM_MCP_KEY:-}"
+      }
+    }
+  }
+}

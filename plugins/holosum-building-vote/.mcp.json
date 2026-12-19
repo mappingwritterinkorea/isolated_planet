@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "holosum-building-vote": {
+      "type": "http",
+      "url": "https://holosum.kr/mcp/building-vote",
+      "headers": {
+        "Authorization": "Bearer ${HOLOSUM_MCP_KEY:-}"
+      }
+    }
+  }
+}

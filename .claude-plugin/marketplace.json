@@ -12,6 +12,36 @@
       "name": "holosum",
       "source": "./plugins/holosum",
       "description": "중개보수, 지분적립형, 청약 가점, 임대료 상한, 상가 임대차 보호 범위 같은 부동산 계산 도구를 클로드 코드에서 씁니다. 처음 쓸 때 이메일 인증으로 열쇠를 받습니다."
+    },
+    {
+      "name": "holosum-brokerage-fee",
+      "source": "./plugins/holosum-brokerage-fee",
+      "description": "중개보수 계산기, 분양권 중개보수 계산기, 분쟁 보고서 양식만 연결합니다(https://holosum.kr/mcp/brokerage-fee)."
+    },
+    {
+      "name": "holosum-equity-share",
+      "source": "./plugins/holosum-equity-share",
+      "description": "지분적립형 계산기만 연결합니다(https://holosum.kr/mcp/equity-share)."
+    },
+    {
+      "name": "holosum-subscription-score",
+      "source": "./plugins/holosum-subscription-score",
+      "description": "청약 가점 계산기만 연결합니다(https://holosum.kr/mcp/subscription-score)."
+    },
+    {
+      "name": "holosum-rent-cap",
+      "source": "./plugins/holosum-rent-cap",
+      "description": "전월세 전환 상한과 증액 상한만 연결합니다(https://holosum.kr/mcp/rent-cap)."
+    },
+    {
+      "name": "holosum-shop-lease-scope",
+      "source": "./plugins/holosum-shop-lease-scope",
+      "description": "상가 임대차 보호 범위만 연결합니다(https://holosum.kr/mcp/shop-lease-scope)."
+    },
+    {
+      "name": "holosum-building-vote",
+      "source": "./plugins/holosum-building-vote",
+      "description": "집합건물 관리단집회 안건별 정족수 표, 등기부 올리기, 안건 정족수 계산을 연결합니다(https://holosum.kr/mcp/building-vote)."
     }
   ]
 }

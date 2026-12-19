@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "holosum-rent-cap": {
+      "type": "http",
+      "url": "https://holosum.kr/mcp/rent-cap",
+      "headers": {
+        "Authorization": "Bearer ${HOLOSUM_MCP_KEY:-}"
+      }
+    }
+  }
+}

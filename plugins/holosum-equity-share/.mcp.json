@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "holosum-equity-share": {
+      "type": "http",
+      "url": "https://holosum.kr/mcp/equity-share",
+      "headers": {
+        "Authorization": "Bearer ${HOLOSUM_MCP_KEY:-}"
+      }
+    }
+  }
+}
