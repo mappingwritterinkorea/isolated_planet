@@ -1,0 +1,10 @@
+{
+  "name": "holosum",
+  "version": "1.0.0",
+  "description": "홀로섬 MCP: 부동산 중개와 집합건물 관리 계산 도구(참고용). 처음 쓸 때 이메일 인증으로 열쇠를 받습니다.",
+  "author": {
+    "name": "홀로섬(holosum.kr)",
+    "url": "https://holosum.kr"
+  },
+  "homepage": "https://holosum.kr"
+}

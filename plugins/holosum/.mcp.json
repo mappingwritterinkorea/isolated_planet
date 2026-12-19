@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "holosum": {
+      "type": "http",
+      "url": "https://holosum.kr/mcp"
+    }
+  }
+}

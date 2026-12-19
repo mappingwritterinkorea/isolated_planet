@@ -1,0 +1,17 @@
+{
+  "name": "holosum-mcp",
+  "owner": {
+    "name": "홀로섬(holosum.kr)",
+    "url": "https://holosum.kr"
+  },
+  "metadata": {
+    "description": "홀로섬 MCP 플러그인 마켓: 부동산 중개와 집합건물 관리 계산 도구"
+  },
+  "plugins": [
+    {
+      "name": "holosum",
+      "source": "./plugins/holosum",
+      "description": "중개보수, 지분적립형, 청약 가점, 임대료 상한, 상가 임대차 보호 범위 같은 부동산 계산 도구를 클로드 코드에서 씁니다. 처음 쓸 때 이메일 인증으로 열쇠를 받습니다."
+    }
+  ]
+}
